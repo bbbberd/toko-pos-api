@@ -1,0 +1,36 @@
+{
+  "name": "toko-pos-api",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/bbbberd/toko-pos-api#readme",
+  "bugs": {
+    "url": "https://github.com/bbbberd/toko-pos-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bbbberd/toko-pos-api.git"
+  },
+  "license": "ISC",
+  "author": "fadli birdie zeinda",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
